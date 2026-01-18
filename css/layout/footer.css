@@ -1,0 +1,20 @@
+﻿.site-footer {
+  border-top: 1px solid var(--c-line);
+  padding: var(--space-6) 0;
+  background: rgba(255, 255, 255, 0.6);
+}
+
+.site-footer .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+}
+
+.footer-links {
+  display: flex;
+  gap: var(--space-4);
+  font-weight: 600;
+  color: var(--c-muted);
+}

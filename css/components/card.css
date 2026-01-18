@@ -1,0 +1,47 @@
+﻿.post-card {
+  background: var(--c-card);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--c-line);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.post-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.card-link {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.card-media {
+  height: 180px;
+  background: linear-gradient(120deg, rgba(217, 101, 63, 0.2), rgba(207, 165, 136, 0.4));
+  background-size: cover;
+  background-position: center;
+}
+
+.card-body {
+  padding: var(--space-5);
+  display: grid;
+  gap: var(--space-3);
+}
+
+.card-meta {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--c-muted);
+}
+
+.empty-state {
+  padding: var(--space-5);
+  border: 1px dashed var(--c-line);
+  border-radius: var(--radius-md);
+  text-align: center;
+  color: var(--c-muted);
+}

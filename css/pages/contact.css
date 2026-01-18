@@ -1,0 +1,4 @@
+﻿.page-contact .note-box {
+  display: grid;
+  gap: var(--space-4);
+}

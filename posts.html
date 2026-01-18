@@ -1,0 +1,99 @@
+﻿<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blog Portfolio | Posts</title>
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body class="page-posts">
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="index.html">Blog Portfolio</a>
+      <nav class="site-nav" aria-label="Principal">
+        <a href="index.html">Inicio</a>
+        <a href="posts.html">Posts</a>
+        <a href="about.html">Acerca</a>
+        <a href="contact.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <h1>Todos los posts</h1>
+        <p>Explorá artículos, notas y experimentos cortos.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <form class="filter-bar" aria-label="Filtros de posts">
+          <label class="input">
+            <span>Buscar</span>
+            <input type="search" name="q" placeholder="Buscar posts">
+          </label>
+          <label class="input">
+            <span>Tema</span>
+            <select name="topic">
+              <option value="all">Todos los temas</option>
+              <option value="design">Diseño</option>
+              <option value="frontend">Front-end</option>
+              <option value="writing">Escritura</option>
+            </select>
+          </label>
+          <button class="btn" type="submit">Filtrar</button>
+        </form>
+
+        <div class="post-list">
+          <article class="post-row">
+            <a href="post.html" class="post-row-link">
+              <div class="post-row-content">
+                <p class="card-meta">18 Ene, 2026 · UI Design</p>
+                <h2>Diseñar un layout de lectura tranquilo</h2>
+                <p>Espaciado, ritmo y tipografía para contenidos largos.</p>
+              </div>
+              <span class="post-row-arrow" aria-hidden="true">→</span>
+            </a>
+          </article>
+          <article class="post-row">
+            <a href="post.html" class="post-row-link">
+              <div class="post-row-content">
+                <p class="card-meta">15 Ene, 2026 · Desarrollo</p>
+                <h2>Por qué importa una CSS modular</h2>
+                <p>Las capas de estilo mantienen el proyecto ordenado y fácil de escalar.</p>
+              </div>
+              <span class="post-row-arrow" aria-hidden="true">→</span>
+            </a>
+          </article>
+          <article class="post-row">
+            <a href="post.html" class="post-row-link">
+              <div class="post-row-content">
+                <p class="card-meta">10 Ene, 2026 · Proceso</p>
+                <h2>De wireframe a HTML en un día</h2>
+                <p>Pasos simples para ir de la idea a una interfaz real rápidamente.</p>
+              </div>
+              <span class="post-row-arrow" aria-hidden="true">→</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Blog Portfolio · Hecho con HTML, CSS y JS.</p>
+      <div class="footer-links">
+        <a href="about.html">Acerca</a>
+        <a href="contact.html">Contacto</a>
+        <a href="posts.html">Posts</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

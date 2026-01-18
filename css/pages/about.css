@@ -1,0 +1,11 @@
+﻿.timeline {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.timeline-item {
+  padding: var(--space-4);
+  border-radius: var(--radius-md);
+  background: #fff;
+  border: 1px solid var(--c-line);
+}

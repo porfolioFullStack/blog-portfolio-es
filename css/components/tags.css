@@ -1,0 +1,16 @@
+﻿.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-top: var(--space-3);
+}
+
+.tag {
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--c-line);
+  color: var(--c-muted);
+  font-weight: 600;
+  font-size: 0.85rem;
+  background: #fff;
+}

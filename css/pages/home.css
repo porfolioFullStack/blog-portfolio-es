@@ -1,0 +1,15 @@
+﻿.hero {
+  padding: var(--space-8) 0 var(--space-6);
+}
+
+.hero .container {
+  display: grid;
+  gap: var(--space-5);
+  max-width: 720px;
+}
+
+.hero-actions {
+  display: flex;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+}

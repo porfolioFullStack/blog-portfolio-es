@@ -1,0 +1,35 @@
+﻿:root {
+  --font-sans: "Space Grotesk", "Trebuchet MS", "Verdana", sans-serif;
+  --font-serif: "Fraunces", "Palatino Linotype", "Georgia", serif;
+
+  --c-ink: #1b1714;
+  --c-ink-soft: #41362f;
+  --c-cream: #f7f1ea;
+  --c-sand: #eadcc9;
+  --c-clay: #cfa588;
+  --c-accent: #d6653f;
+  --c-accent-dark: #b94f2a;
+  --c-muted: #8c8177;
+  --c-line: #e2d3c2;
+  --c-card: #fffaf4;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 24px;
+
+  --shadow-sm: 0 10px 30px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 18px 40px rgba(0, 0, 0, 0.12);
+
+  --transition-fast: 150ms ease;
+  --transition: 240ms ease;
+  --transition-slow: 400ms ease;
+}
