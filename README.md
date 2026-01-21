@@ -41,6 +41,12 @@ Opciones recomendadas:
 
 ---
 
+## Navegacion del proyecto
+
+- Sitio publicado: https://porfoliofullstack.github.io/blog-portfolio-es/index.html
+
+---
+
 ## 🧭 Roadmap inicial
 
 - [ ] Maquetado HTML semántico de todas las páginas
